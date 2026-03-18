@@ -1,14 +1,23 @@
-# Project Chatbot
+# React Chatbot (TypeScript + Tailwind)
 
 A simple chatbot project built with React, TypeScript, Vite, and Tailwind CSS.
 
 This project focuses on beginner-friendly frontend structure while still showing practical features that are useful to discuss with recruiters: reusable components, local state management, React context, persistent data with `localStorage`, light and dark mode, and a responsive chat interface.
 
-## Author
+## Tech Stack
 
-- Srinivas KR
-- Full Stack Developer
-- GitHub: [Srinivas-KR-Dev](https://github.com/Srinivas-KR-Dev)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![Day.js](https://img.shields.io/badge/Day.js-Date_Utility-FF5F5F)
+![React Context](https://img.shields.io/badge/React_Context-Theme_State-0F172A)
+
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS v4
+- Day.js
 
 ## Screenshots
 
@@ -38,14 +47,6 @@ Shows the responsive mobile layout with sample chat messages.
 - Responsive chat layout for desktop and mobile
 - Custom chatbot branding and cleaner recruiter-friendly UI
 - Loading state while chatbot responses are being generated
-
-## Tech Stack
-
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS v4
-- Day.js
 
 ## Project Structure
 
@@ -85,6 +86,11 @@ npm run build
 npm run preview
 ```
 
+## Related Projects
+
+React E-commerce Application  
+https://github.com/Srinivas-KR-Dev/react-ecommerce-typescript
+
 ## Available Scripts
 
 - `npm run dev` starts the Vite development server
@@ -104,6 +110,14 @@ npm run preview
 ## Status
 
 The project is currently lint-clean and builds successfully for production.
+
+This is an ongoing project, and it may continue to change as new improvements, refinements, and features are added.
+
+## Author
+
+- Srinivas KR
+- Full Stack Developer
+- GitHub: [Srinivas-KR-Dev](https://github.com/Srinivas-KR-Dev)
 
 ## License
 
