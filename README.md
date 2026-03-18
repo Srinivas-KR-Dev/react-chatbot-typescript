@@ -4,6 +4,32 @@ A simple chatbot project built with React, TypeScript, Vite, and Tailwind CSS.
 
 This project focuses on beginner-friendly frontend structure while still showing practical features that are useful to discuss with recruiters: reusable components, local state management, React context, persistent data with `localStorage`, light and dark mode, and a responsive chat interface.
 
+## Author
+
+- Srinivas KR
+- Full Stack Developer
+- GitHub: [Srinivas-KR-Dev](https://github.com/Srinivas-KR-Dev)
+
+## Screenshots
+
+### Desktop Preview
+
+Shows the main chatbot conversation in light mode with project-focused sample messages.
+
+![Project Chatbot desktop screenshot](./screenshots/app-home.png)
+
+### Dark Mode Preview
+
+Shows the same chatbot layout in dark mode.
+
+![Project Chatbot dark mode screenshot](./screenshots/app-dark.png)
+
+### Mobile Preview
+
+Shows the responsive mobile layout with sample chat messages.
+
+![Project Chatbot mobile screenshot](./screenshots/app-mobile.png)
+
 ## Features
 
 - Rule-based chatbot responses powered by `supersimpledev`
@@ -24,6 +50,7 @@ This project focuses on beginner-friendly frontend structure while still showing
 ## Project Structure
 
 ```text
+screenshots/    Project screenshots for GitHub and documentation
 src/
   assets/         Images and icons
   components/     Chat UI components
@@ -77,3 +104,7 @@ npm run preview
 ## Status
 
 The project is currently lint-clean and builds successfully for production.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.

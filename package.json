@@ -2,6 +2,20 @@
   "name": "chatbot-project-ts",
   "private": true,
   "version": "0.0.0",
+  "description": "A simple rule-based chatbot project built with React, TypeScript, Vite, and Tailwind CSS.",
+  "author": {
+    "name": "Srinivas KR",
+    "url": "https://github.com/Srinivas-KR-Dev"
+  },
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "chatbot",
+    "frontend"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
