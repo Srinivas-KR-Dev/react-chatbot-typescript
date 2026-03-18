@@ -95,8 +95,8 @@ function App() {
       <div
         className={
           isDarkMode
-            ? "mx-auto flex h-dvh max-w-[720px] flex-col overflow-hidden rounded-[14px] bg-slate-950 px-4 pt-7 pb-2 shadow-[0_8px_22px_rgba(2,6,23,0.35)] max-sm:rounded-none max-sm:px-3 max-sm:pt-4 max-sm:pb-2"
-            : "mx-auto flex h-dvh max-w-[720px] flex-col overflow-hidden rounded-[14px] bg-white px-4 pt-7 pb-2 shadow-[0_3px_12px_rgba(15,23,42,0.07)] max-sm:rounded-none max-sm:px-3 max-sm:pt-4 max-sm:pb-2"
+            ? "mx-auto flex h-dvh max-w-180 flex-col overflow-hidden rounded-[14px] bg-slate-950 px-4 pt-7 pb-2 shadow-[0_8px_22px_rgba(2,6,23,0.35)] max-sm:rounded-none max-sm:px-3 max-sm:pt-4 max-sm:pb-2"
+            : "mx-auto flex h-dvh max-w-180 flex-col overflow-hidden rounded-[14px] bg-white px-4 pt-7 pb-2 shadow-[0_3px_12px_rgba(15,23,42,0.07)] max-sm:rounded-none max-sm:px-3 max-sm:pt-4 max-sm:pb-2"
         }
       >
         <div className="mb-3">

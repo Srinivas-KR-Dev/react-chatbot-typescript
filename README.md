@@ -1,54 +1,79 @@
-# React + TypeScript + Vite
+# Project Chatbot
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple chatbot project built with React, TypeScript, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+This project focuses on beginner-friendly frontend structure while still showing practical features that are useful to discuss with recruiters: reusable components, local state management, React context, persistent data with `localStorage`, light and dark mode, and a responsive chat interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Rule-based chatbot responses powered by `supersimpledev`
+- Chat history saved in `localStorage`
+- Light and dark mode using React context
+- Responsive chat layout for desktop and mobile
+- Custom chatbot branding and cleaner recruiter-friendly UI
+- Loading state while chatbot responses are being generated
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS v4
+- Day.js
+
+## Project Structure
+
+```text
+src/
+  assets/         Images and icons
+  components/     Chat UI components
+  context/        Theme context for light/dark mode
+  App.tsx         Main chatbot page
+  main.tsx        App entry point
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 1. Install dependencies
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+```bash
+npm install
 ```
+
+### 2. Start the development server
+
+```bash
+npm run dev
+```
+
+### 3. Build for production
+
+```bash
+npm run build
+```
+
+### 4. Preview the production build
+
+```bash
+npm run preview
+```
+
+## Available Scripts
+
+- `npm run dev` starts the Vite development server
+- `npm run build` creates a production build
+- `npm run preview` previews the production build locally
+- `npm run lint` runs ESLint checks
+
+## What This Project Demonstrates
+
+- Building a small React app with TypeScript
+- Organizing UI into reusable components
+- Managing chat messages with React state
+- Persisting UI state in the browser
+- Using React context for global theme state
+- Styling with Tailwind utility classes
+
+## Status
+
+The project is currently lint-clean and builds successfully for production.
